@@ -1,0 +1,5 @@
+Welcome to my c++ code style
+Today is Day 15, and we are building a Mini Search Engine.
+This project help me learning a new skill and some new functions
+C++ is a highly efficient and popular programming language.
+Now I am daily increase our skill in c++ and other coding fields
